@@ -1,0 +1,15 @@
+.card{width: 280px;
+height: 380px;
+border: solid,8px,black;
+border-radius: 8px;
+}
+img{width: 280px;
+height: 200px;
+border-radius: 18;
+}
+.content{font-size: 18px;}
+.price{font-size: 20px;
+padding-bottom: 20px;}
+.content{padding-left:8px ;}
+.parent{display: flex;
+gap: 8px;}
